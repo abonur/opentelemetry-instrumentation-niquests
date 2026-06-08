@@ -1,0 +1,7 @@
+# Runtime deps come from the package itself (pip install -e .).
+# These are the additional dependencies needed to run the test suite.
+niquests
+responses
+pytest
+opentelemetry-sdk >= 1.42.0
+opentelemetry-test-utils >= 0.63b1

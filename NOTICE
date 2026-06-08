@@ -1,0 +1,14 @@
+opentelemetry-instrumentation-niquests
+Copyright The OpenTelemetry Authors
+
+This product includes software developed at
+The OpenTelemetry Authors (https://opentelemetry.io/).
+
+The instrumentation code in this package originated as a contribution to
+opentelemetry-python-contrib
+(https://github.com/open-telemetry/opentelemetry-python-contrib). It is
+distributed here as an independent, ad-hoc package so that users of Niquests
+can consume OpenTelemetry instrumentation today, and deliberately mirrors the
+upstream package layout should it ever be adopted there.
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
